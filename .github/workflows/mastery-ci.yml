@@ -33,6 +33,9 @@ jobs:
       - name: Guard hook tests
         run: python3 plugins/mastery/scripts/test_guard_bash.py
 
+      - name: Lint hook tests
+        run: python3 plugins/mastery/scripts/test_lint_after_edit.py
+
       - name: Update-sweep tests
         run: python3 plugins/mastery/skills/claude-updates/scripts/test_check_updates.py
 

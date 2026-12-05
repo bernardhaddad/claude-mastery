@@ -42,6 +42,7 @@ skip() { echo "skip $1: $2"; }
 
 # 1. Unit tests
 run "guard hook tests" python3 plugins/mastery/scripts/test_guard_bash.py
+run "lint hook tests" python3 plugins/mastery/scripts/test_lint_after_edit.py
 run "check_updates tests" python3 plugins/mastery/skills/claude-updates/scripts/test_check_updates.py
 run "render_digest injection tests" python3 plugins/mastery/skills/claude-updates/scripts/test_render_digest.py
 
