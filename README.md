@@ -5,9 +5,16 @@
 verified and committed work, picking the model and effort for each step.
 
 ```
+/plugin marketplace add anthropics/claude-plugins-official
+/plugin marketplace add thedotmack/claude-mem
+/plugin marketplace add karanb192/claude-code-hooks
 /plugin marketplace add bernardhaddad/claude-mastery
 /plugin install mastery@claude-mastery
 ```
+
+The first three lines register the marketplaces that `mastery`'s eleven
+dependency plugins come from; without them it installs but does not load.
+Already added any of them? Skip that line.
 
 Then:
 

@@ -10,7 +10,8 @@ cd claude-mastery
 bash plugins/mastery/scripts/selfcheck.sh
 ```
 
-To try your changes in Claude Code, add your checkout as a local marketplace:
+To try your changes in Claude Code, add the three dependency marketplaces
+from the README's install block, then your checkout as a local marketplace:
 
 ```
 /plugin marketplace add /path/to/claude-mastery

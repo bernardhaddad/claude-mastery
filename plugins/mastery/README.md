@@ -23,17 +23,22 @@ repository, add a routine at claude.ai/code/routines with a GitHub trigger
 request`), or use the GitHub workflows described under "GitHub automation"
 below. Routines run on your subscription.
 
-## Install (the only step, for the installed Claude Code)
+## Install (for the installed Claude Code)
 
 ```
+/plugin marketplace add anthropics/claude-plugins-official
+/plugin marketplace add thedotmack/claude-mem
+/plugin marketplace add karanb192/claude-code-hooks
 /plugin marketplace add bernardhaddad/claude-mastery
 /plugin install mastery@claude-mastery
 ```
 
-The next session start finishes the rest by itself, in the background:
-it registers the three marketplaces the dependencies live in, installs all
-eleven dependency plugins, and sets the subagent caps that let workflows run
-unattended. It re-runs only when the plugin version changes, so later
+The first three lines register the marketplaces the eleven dependency
+plugins come from. Skip them and `mastery` installs but fails to load, so its
+first-run hook never runs (checked 2026-12-05 on Claude Code 2.1.337). With
+them, the install pulls in all eleven dependencies at once. The next session
+start then sets the subagent caps that let workflows run unattended, and
+installs any dependency a later version adds. It re-runs only when the plugin version changes, so later
 additions arrive on their own. Log: `~/.claude/mastery/bootstrap.log` (or
 the plugin data directory).
 
