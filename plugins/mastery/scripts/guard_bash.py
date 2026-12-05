@@ -61,7 +61,7 @@ BLOCKED = [
 for pattern, why in BLOCKED:
     if re.search(pattern, cmd):
         print(
-            f"Blocked by .claude/hooks/guard_bash.py: {why}. Command: {cmd[:200]}",
+            f"Blocked by the mastery Bash guard: {why}. Command: {cmd[:200]}",
             file=sys.stderr,
         )
         sys.exit(2)
